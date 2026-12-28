@@ -30,7 +30,7 @@ Find out how SAP Datasphere helps line-of-business users get the job done. Disco
 * [Access to SAP Analytics Cloud tenant](https://trial-bdc-sac-3.eu10.sapanalytics.cloud/)
 
   * User-ID: AC249258Uxx, where XX are the last 2 digits assigned by the trainers onsite at SAP TechEd.  
-  * Password: ObaHuRSyEQ1!
+  
 
 * You will also need a set of files for these exercises  <br>
 Download the ZIP-file from the GitHub site: :arrow_right: ([DA264_Resources.zip](https://github.com/SAP-samples/teched2025-DA264/raw/refs/heads/main/DA264_Resources.zip)) (button "download raw file")
